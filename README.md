@@ -12,7 +12,7 @@ It includes the functional linear regression, linear discriminant analysis and t
 You can install the development version of hdfda like so:
 
 ``` r
-devtools::install_github("statKim/hdfda")
+pak::pak("statKim/hdfda")
 ```
 
 ## Example
